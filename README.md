@@ -6,3 +6,5 @@ After the training of the model, it starts a gradio server which can then be use
 #### Getting Started
 
 You can get started with the repo by running pip install -e .
+
+This project uses pytorch for downloading the model and the dataset, lightning for augmeting the training, gradio for the webserver and mlflow for storing the run details
